@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-13T00:45:36.950323+08:00",
+  "generatedAt": "2026-12-19T15:41:39.850864+08:00",
   "period": {
-    "label": "2026/12/07 - 2026/12/13",
-    "start": "2026-12-07",
-    "end": "2026-12-13"
+    "label": "2026/12/14 - 2026/12/20",
+    "start": "2026-12-14",
+    "end": "2026-12-20"
   },
   "site": {
     "title": "一周市场周报",
@@ -14,7 +14,7 @@
       "label": "一周 A 股热评",
       "subtitle": "本周市场情绪 Top 10",
       "source": "东方财富人气榜 / 公开市场数据",
-      "updatedLabel": "自动更新完成",
+      "updatedLabel": "取数失败，保留上期",
       "aiStatus": "DeepSeek 评价失败",
       "accent": "#df7a63",
       "items": [
@@ -120,107 +120,101 @@
       "items": [
         {
           "rank": 1,
+          "symbol": "MU",
+          "name": "Micron Technology",
+          "score": 99,
+          "metric": "644 mentions",
+          "change": "排名持平",
+          "summary": "Reddit 股票社区热度第 1，本期提及 644 次、点赞 1,324 次，讨论排名较前期持平。"
+        },
+        {
+          "rank": 2,
           "symbol": "NVDA",
           "name": "NVIDIA",
           "score": 99,
-          "metric": "306 mentions",
+          "metric": "345 mentions",
           "change": "排名持平",
-          "summary": "Reddit 股票社区热度第 1，本期提及 306 次、点赞 2,618 次，讨论排名较前期持平。",
+          "summary": "Reddit 股票社区热度第 2，本期提及 345 次、点赞 887 次，讨论排名较前期持平。",
           "logoDomain": "nvidia.com",
           "logoUrl": "https://geticon.dev/?url=nvidia.com"
         },
         {
-          "rank": 2,
-          "symbol": "GOOG",
-          "name": "Alphabet (Google)",
+          "rank": 3,
+          "symbol": "TSLA",
+          "name": "Tesla",
           "score": 99,
-          "metric": "68 mentions",
+          "metric": "83 mentions",
           "change": "排名上升",
-          "summary": "Reddit 股票社区热度第 3，本期提及 68 次、点赞 207 次，讨论排名较前期上升。",
+          "summary": "Reddit 股票社区热度第 5，本期提及 83 次、点赞 233 次，讨论排名较前期上升。",
+          "logoDomain": "tesla.com",
+          "logoUrl": "https://geticon.dev/?url=tesla.com"
+        },
+        {
+          "rank": 4,
+          "symbol": "SPCX",
+          "name": "SpaceX",
+          "score": 95,
+          "metric": "64 mentions",
+          "change": "排名上升",
+          "summary": "Reddit 股票社区热度第 6，本期提及 64 次、点赞 165 次，讨论排名较前期上升。"
+        },
+        {
+          "rank": 5,
+          "symbol": "GOOGL",
+          "name": "Alphabet (Google)",
+          "score": 91,
+          "metric": "55 mentions",
+          "change": "排名上升",
+          "summary": "Reddit 股票社区热度第 7，本期提及 55 次、点赞 173 次，讨论排名较前期上升。",
           "logoDomain": "abc.xyz",
           "logoUrl": "https://geticon.dev/?url=abc.xyz"
         },
         {
-          "rank": 3,
-          "symbol": "MU",
-          "name": "Micron Technology",
-          "score": 99,
-          "metric": "53 mentions",
-          "change": "排名回落",
-          "summary": "Reddit 股票社区热度第 5，本期提及 53 次、点赞 586 次，讨论排名较前期回落。"
-        },
-        {
-          "rank": 4,
-          "symbol": "DTE",
-          "name": "DTE Energy",
-          "score": 94,
-          "metric": "37 mentions",
-          "change": "排名上升",
-          "summary": "Reddit 股票社区热度第 6，本期提及 37 次、点赞 40 次，讨论排名较前期上升。"
-        },
-        {
-          "rank": 5,
-          "symbol": "MSTR",
-          "name": "MicroStrategy",
-          "score": 90,
-          "metric": "37 mentions",
-          "change": "排名上升",
-          "summary": "Reddit 股票社区热度第 7，本期提及 37 次、点赞 339 次，讨论排名较前期上升。",
-          "logoDomain": "strategy.com",
-          "logoUrl": "https://geticon.dev/?url=strategy.com"
-        },
-        {
           "rank": 6,
-          "symbol": "ORCL",
-          "name": "Oracle",
-          "score": 85,
-          "metric": "32 mentions",
-          "change": "排名上升",
-          "summary": "Reddit 股票社区热度第 8，本期提及 32 次、点赞 736 次，讨论排名较前期上升。",
-          "logoDomain": "oracle.com",
-          "logoUrl": "https://geticon.dev/?url=oracle.com"
+          "symbol": "SNDK",
+          "name": "Sandisk",
+          "score": 87,
+          "metric": "55 mentions",
+          "change": "排名持平",
+          "summary": "Reddit 股票社区热度第 8，本期提及 55 次、点赞 93 次，讨论排名较前期持平。"
         },
         {
           "rank": 7,
-          "symbol": "GOOGL",
+          "symbol": "GOOG",
           "name": "Alphabet (Google)",
-          "score": 81,
-          "metric": "30 mentions",
+          "score": 82,
+          "metric": "47 mentions",
           "change": "排名上升",
-          "summary": "Reddit 股票社区热度第 9，本期提及 30 次、点赞 59 次，讨论排名较前期上升。",
+          "summary": "Reddit 股票社区热度第 9，本期提及 47 次、点赞 274 次，讨论排名较前期上升。",
           "logoDomain": "abc.xyz",
           "logoUrl": "https://geticon.dev/?url=abc.xyz"
         },
         {
           "rank": 8,
-          "symbol": "NFLX",
-          "name": "Netflix",
-          "score": 77,
-          "metric": "28 mentions",
-          "change": "排名上升",
-          "summary": "Reddit 股票社区热度第 10，本期提及 28 次、点赞 51 次，讨论排名较前期上升。",
-          "logoDomain": "netflix.com",
-          "logoUrl": "https://geticon.dev/?url=netflix.com"
+          "symbol": "DTE",
+          "name": "DTE Energy",
+          "score": 78,
+          "metric": "47 mentions",
+          "change": "排名回落",
+          "summary": "Reddit 股票社区热度第 10，本期提及 47 次、点赞 94 次，讨论排名较前期回落。"
         },
         {
           "rank": 9,
-          "symbol": "SPCX",
-          "name": "SpaceX",
-          "score": 72,
-          "metric": "27 mentions",
+          "symbol": "GM",
+          "name": "General Motors",
+          "score": 74,
+          "metric": "42 mentions",
           "change": "排名上升",
-          "summary": "Reddit 股票社区热度第 11，本期提及 27 次、点赞 279 次，讨论排名较前期上升。"
+          "summary": "Reddit 股票社区热度第 11，本期提及 42 次、点赞 1,212 次，讨论排名较前期上升。"
         },
         {
           "rank": 10,
-          "symbol": "AMD",
-          "name": "AMD",
-          "score": 68,
-          "metric": "25 mentions",
-          "change": "排名回落",
-          "summary": "Reddit 股票社区热度第 12，本期提及 25 次、点赞 436 次，讨论排名较前期回落。",
-          "logoDomain": "amd.com",
-          "logoUrl": "https://geticon.dev/?url=amd.com"
+          "symbol": "BB",
+          "name": "BlackBerry",
+          "score": 70,
+          "metric": "37 mentions",
+          "change": "排名上升",
+          "summary": "Reddit 股票社区热度第 12，本期提及 37 次、点赞 363 次，讨论排名较前期上升。"
         }
       ]
     }

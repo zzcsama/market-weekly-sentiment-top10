@@ -1,0 +1,223 @@
+{
+  "generatedAt": "2026-12-19T15:41:39.850864+08:00",
+  "period": {
+    "label": "2026/12/14 - 2026/12/20",
+    "start": "2026-12-14",
+    "end": "2026-12-20"
+  },
+  "site": {
+    "title": "一周市场周报",
+    "description": "A 股与美股的每周市场信息图。仅用于观察市场情绪，不构成投资建议。"
+  },
+  "markets": {
+    "cn": {
+      "label": "一周 A 股热评",
+      "subtitle": "本周市场情绪 Top 10",
+      "source": "东方财富人气榜 / 公开市场数据",
+      "updatedLabel": "取数失败，保留上期",
+      "aiStatus": "DeepSeek 评价失败",
+      "accent": "#df7a63",
+      "items": [
+        {
+          "rank": 1,
+          "symbol": "SH600797",
+          "name": "浙大网新",
+          "score": 99,
+          "metric": "人气榜第 1",
+          "change": "+10.01%",
+          "summary": "东方财富人气榜第 1，股价本周上涨 10.01%，人气排名带动讨论热度升温。"
+        },
+        {
+          "rank": 2,
+          "symbol": "SZ002432",
+          "name": "九安医疗",
+          "score": 99,
+          "metric": "人气榜第 2",
+          "change": "+10.00%",
+          "summary": "东方财富人气榜第 2，股价本周上涨 10.00%，人气排名带动讨论热度升温。"
+        },
+        {
+          "rank": 3,
+          "symbol": "SH600126",
+          "name": "杭钢股份",
+          "score": 99,
+          "metric": "人气榜第 3",
+          "change": "+10.04%",
+          "summary": "东方财富人气榜第 3，股价本周上涨 10.04%，人气排名带动讨论热度升温。"
+        },
+        {
+          "rank": 4,
+          "symbol": "SZ000818",
+          "name": "航锦科技",
+          "score": 99,
+          "metric": "人气榜第 4",
+          "change": "+10.02%",
+          "summary": "东方财富人气榜第 4，股价本周上涨 10.02%，人气排名带动讨论热度升温。"
+        },
+        {
+          "rank": 5,
+          "symbol": "SZ000158",
+          "name": "常山北明",
+          "score": 97,
+          "metric": "人气榜第 5",
+          "change": "-6.22%",
+          "summary": "东方财富人气榜第 5，股价本周回落 6.22%，人气排名带动讨论热度升温。"
+        },
+        {
+          "rank": 6,
+          "symbol": "SZ000721",
+          "name": "西安饮食",
+          "score": 98,
+          "metric": "人气榜第 6",
+          "change": "+9.99%",
+          "summary": "东方财富人气榜第 6，股价本周上涨 9.99%，人气排名带动讨论热度升温。"
+        },
+        {
+          "rank": 7,
+          "symbol": "SZ000521",
+          "name": "长虹美菱",
+          "score": 94,
+          "metric": "人气榜第 7",
+          "change": "+10.06%",
+          "summary": "东方财富人气榜第 7，股价本周上涨 10.06%，人气排名带动讨论热度升温。"
+        },
+        {
+          "rank": 8,
+          "symbol": "SH600410",
+          "name": "华胜天成",
+          "score": 89,
+          "metric": "人气榜第 8",
+          "change": "-8.95%",
+          "summary": "东方财富人气榜第 8，股价本周回落 8.95%，人气排名带动讨论热度升温。"
+        },
+        {
+          "rank": 9,
+          "symbol": "SZ300766",
+          "name": "每日互动",
+          "score": 86,
+          "metric": "人气榜第 9",
+          "change": "+20.00%",
+          "summary": "东方财富人气榜第 9，股价本周上涨 20.00%，人气排名带动讨论热度升温。"
+        },
+        {
+          "rank": 10,
+          "symbol": "SH600571",
+          "name": "信雅达",
+          "score": 82,
+          "metric": "人气榜第 10",
+          "change": "+10.05%",
+          "summary": "东方财富人气榜第 10，股价本周上涨 10.05%，人气排名带动讨论热度升温。"
+        }
+      ]
+    },
+    "us": {
+      "label": "一周 美股热评",
+      "subtitle": "本周市场情绪 Top 10",
+      "source": "ApeWisdom / Reddit 股票社区热度",
+      "updatedLabel": "自动更新完成",
+      "aiStatus": "DeepSeek 评价失败",
+      "accent": "#8fb9ff",
+      "items": [
+        {
+          "rank": 1,
+          "symbol": "MU",
+          "name": "Micron Technology",
+          "score": 99,
+          "metric": "644 mentions",
+          "change": "排名持平",
+          "summary": "Reddit 股票社区热度第 1，本期提及 644 次、点赞 1,324 次，讨论排名较前期持平。"
+        },
+        {
+          "rank": 2,
+          "symbol": "NVDA",
+          "name": "NVIDIA",
+          "score": 99,
+          "metric": "345 mentions",
+          "change": "排名持平",
+          "summary": "Reddit 股票社区热度第 2，本期提及 345 次、点赞 887 次，讨论排名较前期持平。",
+          "logoDomain": "nvidia.com",
+          "logoUrl": "https://geticon.dev/?url=nvidia.com"
+        },
+        {
+          "rank": 3,
+          "symbol": "TSLA",
+          "name": "Tesla",
+          "score": 99,
+          "metric": "83 mentions",
+          "change": "排名上升",
+          "summary": "Reddit 股票社区热度第 5，本期提及 83 次、点赞 233 次，讨论排名较前期上升。",
+          "logoDomain": "tesla.com",
+          "logoUrl": "https://geticon.dev/?url=tesla.com"
+        },
+        {
+          "rank": 4,
+          "symbol": "SPCX",
+          "name": "SpaceX",
+          "score": 95,
+          "metric": "64 mentions",
+          "change": "排名上升",
+          "summary": "Reddit 股票社区热度第 6，本期提及 64 次、点赞 165 次，讨论排名较前期上升。"
+        },
+        {
+          "rank": 5,
+          "symbol": "GOOGL",
+          "name": "Alphabet (Google)",
+          "score": 91,
+          "metric": "55 mentions",
+          "change": "排名上升",
+          "summary": "Reddit 股票社区热度第 7，本期提及 55 次、点赞 173 次，讨论排名较前期上升。",
+          "logoDomain": "abc.xyz",
+          "logoUrl": "https://geticon.dev/?url=abc.xyz"
+        },
+        {
+          "rank": 6,
+          "symbol": "SNDK",
+          "name": "Sandisk",
+          "score": 87,
+          "metric": "55 mentions",
+          "change": "排名持平",
+          "summary": "Reddit 股票社区热度第 8，本期提及 55 次、点赞 93 次，讨论排名较前期持平。"
+        },
+        {
+          "rank": 7,
+          "symbol": "GOOG",
+          "name": "Alphabet (Google)",
+          "score": 82,
+          "metric": "47 mentions",
+          "change": "排名上升",
+          "summary": "Reddit 股票社区热度第 9，本期提及 47 次、点赞 274 次，讨论排名较前期上升。",
+          "logoDomain": "abc.xyz",
+          "logoUrl": "https://geticon.dev/?url=abc.xyz"
+        },
+        {
+          "rank": 8,
+          "symbol": "DTE",
+          "name": "DTE Energy",
+          "score": 78,
+          "metric": "47 mentions",
+          "change": "排名回落",
+          "summary": "Reddit 股票社区热度第 10，本期提及 47 次、点赞 94 次，讨论排名较前期回落。"
+        },
+        {
+          "rank": 9,
+          "symbol": "GM",
+          "name": "General Motors",
+          "score": 74,
+          "metric": "42 mentions",
+          "change": "排名上升",
+          "summary": "Reddit 股票社区热度第 11，本期提及 42 次、点赞 1,212 次，讨论排名较前期上升。"
+        },
+        {
+          "rank": 10,
+          "symbol": "BB",
+          "name": "BlackBerry",
+          "score": 70,
+          "metric": "37 mentions",
+          "change": "排名上升",
+          "summary": "Reddit 股票社区热度第 12，本期提及 37 次、点赞 363 次，讨论排名较前期上升。"
+        }
+      ]
+    }
+  },
+  "disclaimer": "本报告仅反映公开数据中的市场讨论热度和情绪变化，不构成任何投资建议。"
+}
