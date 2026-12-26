@@ -1,0 +1,223 @@
+{
+  "generatedAt": "2026-12-26T16:28:26.053702+08:00",
+  "period": {
+    "label": "2026/12/21 - 2026/12/27",
+    "start": "2026-12-21",
+    "end": "2026-12-27"
+  },
+  "site": {
+    "title": "一周市场周报",
+    "description": "A 股与美股的每周市场信息图。仅用于观察市场情绪，不构成投资建议。"
+  },
+  "markets": {
+    "cn": {
+      "label": "一周 A 股热评",
+      "subtitle": "本周市场情绪 Top 10",
+      "source": "东方财富人气榜 / 公开市场数据",
+      "updatedLabel": "自动更新完成",
+      "aiStatus": "DeepSeek 评价失败",
+      "accent": "#df7a63",
+      "items": [
+        {
+          "rank": 1,
+          "symbol": "SZ002439",
+          "name": "启明星辰",
+          "score": 99,
+          "metric": "人气榜第 1",
+          "change": "+9.98%",
+          "summary": "东方财富人气榜第 1，股价本周上涨 9.98%，人气排名带动讨论热度升温。"
+        },
+        {
+          "rank": 2,
+          "symbol": "SZ002212",
+          "name": "天融信",
+          "score": 99,
+          "metric": "人气榜第 2",
+          "change": "+10.00%",
+          "summary": "东方财富人气榜第 2，股价本周上涨 10.00%，人气排名带动讨论热度升温。"
+        },
+        {
+          "rank": 3,
+          "symbol": "SH600392",
+          "name": "盛和资源",
+          "score": 99,
+          "metric": "人气榜第 3",
+          "change": "+9.98%",
+          "summary": "东方财富人气榜第 3，股价本周上涨 9.98%，人气排名带动讨论热度升温。"
+        },
+        {
+          "rank": 4,
+          "symbol": "SH603232",
+          "name": "格尔软件",
+          "score": 99,
+          "metric": "人气榜第 4",
+          "change": "+10.01%",
+          "summary": "东方财富人气榜第 4，股价本周上涨 10.01%，人气排名带动讨论热度升温。"
+        },
+        {
+          "rank": 5,
+          "symbol": "SZ002645",
+          "name": "华宏科技",
+          "score": 99,
+          "metric": "人气榜第 5",
+          "change": "+9.99%",
+          "summary": "东方财富人气榜第 5，股价本周上涨 9.99%，人气排名带动讨论热度升温。"
+        },
+        {
+          "rank": 6,
+          "symbol": "SZ002045",
+          "name": "国光电器",
+          "score": 87,
+          "metric": "人气榜第 6",
+          "change": "+0.87%",
+          "summary": "东方财富人气榜第 6，股价本周上涨 0.87%，人气排名带动讨论热度升温。"
+        },
+        {
+          "rank": 7,
+          "symbol": "SZ002104",
+          "name": "恒宝股份",
+          "score": 94,
+          "metric": "人气榜第 7",
+          "change": "+9.99%",
+          "summary": "东方财富人气榜第 7，股价本周上涨 9.99%，人气排名带动讨论热度升温。"
+        },
+        {
+          "rank": 8,
+          "symbol": "SZ002889",
+          "name": "东方嘉盛",
+          "score": 90,
+          "metric": "人气榜第 8",
+          "change": "+10.02%",
+          "summary": "东方财富人气榜第 8，股价本周上涨 10.02%，人气排名带动讨论热度升温。"
+        },
+        {
+          "rank": 9,
+          "symbol": "SZ000795",
+          "name": "英洛华",
+          "score": 84,
+          "metric": "人气榜第 9",
+          "change": "+8.00%",
+          "summary": "东方财富人气榜第 9，股价本周上涨 8.00%，人气排名带动讨论热度升温。"
+        },
+        {
+          "rank": 10,
+          "symbol": "SH603906",
+          "name": "龙蟠科技",
+          "score": 82,
+          "metric": "人气榜第 10",
+          "change": "+10.04%",
+          "summary": "东方财富人气榜第 10，股价本周上涨 10.04%，人气排名带动讨论热度升温。"
+        }
+      ]
+    },
+    "us": {
+      "label": "一周 美股热评",
+      "subtitle": "本周市场情绪 Top 10",
+      "source": "ApeWisdom / Reddit 股票社区热度",
+      "updatedLabel": "自动更新完成",
+      "aiStatus": "DeepSeek 评价失败",
+      "accent": "#8fb9ff",
+      "items": [
+        {
+          "rank": 1,
+          "symbol": "NVDA",
+          "name": "NVIDIA",
+          "score": 99,
+          "metric": "23 mentions",
+          "change": "排名回落",
+          "summary": "Reddit 股票社区热度第 3，本期提及 23 次、点赞 66 次，讨论排名较前期回落。",
+          "logoDomain": "nvidia.com",
+          "logoUrl": "https://geticon.dev/?url=nvidia.com"
+        },
+        {
+          "rank": 2,
+          "symbol": "AMD",
+          "name": "AMD",
+          "score": 99,
+          "metric": "21 mentions",
+          "change": "排名上升",
+          "summary": "Reddit 股票社区热度第 4，本期提及 21 次、点赞 575 次，讨论排名较前期上升。",
+          "logoDomain": "amd.com",
+          "logoUrl": "https://geticon.dev/?url=amd.com"
+        },
+        {
+          "rank": 3,
+          "symbol": "AGI",
+          "name": "Alamos Gold",
+          "score": 95,
+          "metric": "18 mentions",
+          "change": "排名上升",
+          "summary": "Reddit 股票社区热度第 5，本期提及 18 次、点赞 76 次，讨论排名较前期上升。"
+        },
+        {
+          "rank": 4,
+          "symbol": "IT",
+          "name": "Gartner",
+          "score": 90,
+          "metric": "14 mentions",
+          "change": "排名上升",
+          "summary": "Reddit 股票社区热度第 6，本期提及 14 次、点赞 28 次，讨论排名较前期上升。"
+        },
+        {
+          "rank": 5,
+          "symbol": "MSTR",
+          "name": "MicroStrategy",
+          "score": 86,
+          "metric": "14 mentions",
+          "change": "排名上升",
+          "summary": "Reddit 股票社区热度第 7，本期提及 14 次、点赞 23 次，讨论排名较前期上升。",
+          "logoDomain": "strategy.com",
+          "logoUrl": "https://geticon.dev/?url=strategy.com"
+        },
+        {
+          "rank": 6,
+          "symbol": "DTE",
+          "name": "DTE Energy",
+          "score": 82,
+          "metric": "13 mentions",
+          "change": "排名回落",
+          "summary": "Reddit 股票社区热度第 8，本期提及 13 次、点赞 31 次，讨论排名较前期回落。"
+        },
+        {
+          "rank": 7,
+          "symbol": "GOOG",
+          "name": "Alphabet (Google)",
+          "score": 69,
+          "metric": "10 mentions",
+          "change": "排名上升",
+          "summary": "Reddit 股票社区热度第 11，本期提及 10 次、点赞 207 次，讨论排名较前期上升。",
+          "logoDomain": "abc.xyz",
+          "logoUrl": "https://geticon.dev/?url=abc.xyz"
+        },
+        {
+          "rank": 8,
+          "symbol": "ES",
+          "name": "Eversource Energy",
+          "score": 65,
+          "metric": "10 mentions",
+          "change": "排名上升",
+          "summary": "Reddit 股票社区热度第 12，本期提及 10 次、点赞 52 次，讨论排名较前期上升。"
+        },
+        {
+          "rank": 9,
+          "symbol": "PANW",
+          "name": "Palo Alto Networks",
+          "score": 63,
+          "metric": "10 mentions",
+          "change": "排名上升",
+          "summary": "Reddit 股票社区热度第 13，本期提及 10 次、点赞 14 次，讨论排名较前期上升。"
+        },
+        {
+          "rank": 10,
+          "symbol": "EU",
+          "name": "enCore Energy",
+          "score": 63,
+          "metric": "10 mentions",
+          "change": "排名上升",
+          "summary": "Reddit 股票社区热度第 14，本期提及 10 次、点赞 17 次，讨论排名较前期上升。"
+        }
+      ]
+    }
+  },
+  "disclaimer": "本报告仅反映公开数据中的市场讨论热度和情绪变化，不构成任何投资建议。"
+}
